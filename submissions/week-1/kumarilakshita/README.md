@@ -22,4 +22,4 @@ Happy: 3 marks — two dot eyes do most of the work, and the smile curve finishe
 Sad: 3 marks — the same two dots, but the frown curve flips the whole mood.
 Meh (optional): 3 marks — two dots plus a perfectly straight mouth line; nothing about it is trying.
 
-**Figma (Day 3):** <paste your Figma link here>
+**Figma (Day 3):** https://www.figma.com/design/T7tsYmUIlhp1EdsuE6mcp3/Day-03-%E2%80%94-Amused?node-id=0-1&t=97IhxYVzNrSYwjZw-1
