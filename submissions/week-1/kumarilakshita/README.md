@@ -14,4 +14,4 @@ Silhouette test: yes, I could tell all three apart instantly — the circle read
 Base character: circle — it felt the friendliest and most approachable.
 Unique feature: two round ears on top of the head — it makes the character look alert and curious, like a small creature that just woke up.
 
-**Figma (Day 2):** https://www.figma.com/design/WV3GOfYmTeUwTpmUbKJEq5/Day-02-%E2%80%94-The-Silhouette-Test?node-id=0-1&t=97IhxYUvNrSYwjZw-1
+**Figma (Day 2):** https://www.figma.com/design/GRd9K5E3VKSbocG0Qm0rpk/emoji-lab-day-2?node-id=0-1&t=SJw4KzC85OkucStN-1
