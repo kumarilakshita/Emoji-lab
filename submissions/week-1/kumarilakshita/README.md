@@ -6,7 +6,7 @@ Circle: friendly, soft and easy to approach.
 Square: stable, reliable, a little serious.
 Triangle: energetic, sharp and ready to move.
 
-**Figma (Day 1):** <paste your Figma link here>
+**Figma (Day 1):** https://www.figma.com/design/fmE90fxlejBOAXiyOn7VaE/emoji-lab-day-1
 
 ## Day 2 — The Silhouette Test
 
